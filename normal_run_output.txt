@@ -1,0 +1,73 @@
+=======================================================
+WEEK 1 - EXPENSE DATA CLEANING AND ANALYSIS
+=======================================================
+
+ORIGINAL DATASET
+      Date      Category        Description  Amount
+2026-01-01          Food          Groceries  1200.0
+2026-01-02        Travel         Bus ticket   250.0
+2026-01-03      Shopping            Clothes  1800.0
+2026-01-04          Food         Restaurant   650.0
+2026-01-05     Utilities   Electricity bill  1200.0
+2026-01-06        Travel          Auto fare   150.0
+2026-01-07 Entertainment       Movie ticket   400.0
+2026-01-08          Food          Groceries   900.0
+2026-01-09      Shopping              Shoes  2500.0
+2026-01-10     Utilities      Internet bill     NaN
+2026-01-11        Travel       Train ticket   500.0
+2026-01-12          Food         Restaurant   750.0
+2026-01-03      Shopping            Clothes  1800.0
+2026-01-13 Entertainment Music subscription   300.0
+2026-01-14           NaN    Household items   850.0
+2026-01-15          Food                NaN   600.0
+2026-01-16        Travel           Cab fare   350.0
+
+Original dataset shape: (17, 4)
+
+MISSING VALUES
+Date           0
+Category       1
+Description    1
+Amount         1
+dtype: int64
+
+DUPLICATE RECORDS: 1
+
+CLEANED DATASET
+      Date      Category        Description  Amount
+2026-01-01          Food          Groceries  1200.0
+2026-01-02        Travel         Bus ticket   250.0
+2026-01-03      Shopping            Clothes  1800.0
+2026-01-04          Food         Restaurant   650.0
+2026-01-05     Utilities   Electricity bill  1200.0
+2026-01-06        Travel          Auto fare   150.0
+2026-01-07 Entertainment       Movie ticket   400.0
+2026-01-08          Food          Groceries   900.0
+2026-01-09      Shopping              Shoes  2500.0
+2026-01-10     Utilities      Internet bill   650.0
+2026-01-11        Travel       Train ticket   500.0
+2026-01-12          Food         Restaurant   750.0
+2026-01-13 Entertainment Music subscription   300.0
+2026-01-14       Unknown    Household items   850.0
+2026-01-15          Food      Not Specified   600.0
+2026-01-16        Travel           Cab fare   350.0
+
+Cleaned dataset shape: (16, 4)
+
+CATEGORY-WISE EXPENSE TOTALS
+Category
+Shopping         4300.0
+Food             4100.0
+Utilities        1850.0
+Travel           1250.0
+Unknown           850.0
+Entertainment     700.0
+
+EXPENSE SUMMARY
+Total Expense: Rs. 13050.00
+Average Expense: Rs. 815.62
+Maximum Expense: Rs. 2500.00
+Minimum Expense: Rs. 150.00
+
+Bar chart saved as category_expenses.png
+Analysis completed successfully!

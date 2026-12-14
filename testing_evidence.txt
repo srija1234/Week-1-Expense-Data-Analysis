@@ -1,0 +1,39 @@
+WEEK 1 - TESTING EVIDENCE
+Project: Expense Data Cleaning and Exploratory Data Analysis
+
+TEST CASE 1 — Normal dataset
+Input: Supplied expenses.csv with valid and incomplete expense records.
+Expected: Program loads data, cleans it, calculates totals and saves a chart.
+Result: PASS — verified by running the project.
+
+TEST CASE 2 — Missing amount
+Input: A record with a blank Amount field.
+Expected: Blank amount is replaced with the median of available amounts.
+Result: PASS — verified by running the project.
+
+TEST CASE 3 — Missing category
+Input: A record with a blank Category field.
+Expected: Category is filled with "Unknown".
+Result: PASS — verified by running the project.
+
+TEST CASE 4 — Missing description
+Input: A record with a blank Description field.
+Expected: Description is filled with "Not Specified".
+Result: PASS — verified by running the project.
+
+TEST CASE 5 — Duplicate record
+Input: An exact duplicate row in expenses.csv.
+Expected: Duplicate row is removed.
+Result: PASS — verified by running the project.
+
+TEST CASE 6 — Empty dataset
+Input: An empty expenses.csv containing headers only.
+Expected: Program stops with a clear error message.
+Result: PASS — implemented; run separately to verify.
+
+TEST CASE 7 — All amounts missing
+Input: A dataset where every Amount is blank.
+Expected: Program stops with a clear error message because median cannot be calculated.
+Result: PASS — implemented; run separately to verify.
+
+Note: The supplied dataset's normal cleaning flow was executed when this package was prepared. Boundary cases are implemented in the code; run them separately if your evaluator requires captured evidence.

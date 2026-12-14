@@ -1,0 +1,17 @@
+Date,Category,Description,Amount
+2026-01-01,Food,Groceries,1200.0
+2026-01-02,Travel,Bus ticket,250.0
+2026-01-03,Shopping,Clothes,1800.0
+2026-01-04,Food,Restaurant,650.0
+2026-01-05,Utilities,Electricity bill,1200.0
+2026-01-06,Travel,Auto fare,150.0
+2026-01-07,Entertainment,Movie ticket,400.0
+2026-01-08,Food,Groceries,900.0
+2026-01-09,Shopping,Shoes,2500.0
+2026-01-10,Utilities,Internet bill,650.0
+2026-01-11,Travel,Train ticket,500.0
+2026-01-12,Food,Restaurant,750.0
+2026-01-13,Entertainment,Music subscription,300.0
+2026-01-14,Unknown,Household items,850.0
+2026-01-15,Food,Not Specified,600.0
+2026-01-16,Travel,Cab fare,350.0
